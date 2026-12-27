@@ -239,7 +239,7 @@ Word或者一些网站支持的富文本编辑器，可以让我们更改内容�
 在开头的三个反引号后面，还可以跟上代码语言的名字，这样Markdown就会展示针对那个语言的语法高亮。
 
 ````markdown
-​```python
+```python
 import math
 print("Hello World!")
 print(math.pi)

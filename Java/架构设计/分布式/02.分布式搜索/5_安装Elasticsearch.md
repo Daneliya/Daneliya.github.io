@@ -515,3 +515,5 @@ docker-compose up
 ## 参考资料
 
 https://blog.csdn.net/Acloasia/article/details/130683934
+
+Kibana配置教程：https://www.cnblogs.com/chenqionghe/p/12503181.html

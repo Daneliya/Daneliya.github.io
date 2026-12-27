@@ -100,3 +100,6 @@ https://start.spring.io/actuator/info
 本程序为Restful控制器中追加了接口的注解描述，当程序启动后可以通过swagger-ui.html地址进行访问，页面运行后的效果如图
 
 ## 四、SpringSecurity安全访问
+
+> 引用来源：[CSDN 原文](https://blog.csdn.net/xt314159/article/details/123372353)\
+> 本站为个人知识库，仅供学习使用，不作商业用途；版权归原作者所有，如有侵权请联系删除。

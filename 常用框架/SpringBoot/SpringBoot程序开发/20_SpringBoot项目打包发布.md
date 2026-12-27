@@ -50,3 +50,6 @@ java -jar xxx.jar
 此时，SpringBoot项目将以一个独立的\*.jar文件的方式执行。将此jar文件上传到任何配置有JDK的系统内，可以轻松实现项目的发布。
 
 参考资料：https://blog.csdn.net/ttzommed/article/details/114984341
+
+> 引用来源：[blog.csdn.net](https://blog.csdn.net/ttzommed/article/details/114984341)\
+> 本站为个人知识库，仅供学习使用，不作商业用途；版权归原作者所有，如有侵权请联系删除。

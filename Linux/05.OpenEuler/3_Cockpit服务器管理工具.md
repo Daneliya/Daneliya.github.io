@@ -186,3 +186,6 @@ systemctl status cockpit.socket
 firewall-cmd --permanent --add-port=9091/tcp
 firewall-cmd --reload
 ```
+
+> 引用来源：[zhuanlan.zhihu.com](https://zhuanlan.zhihu.com/p/113270502)\
+> 本站为个人知识库，仅供学习使用，不作商业用途；版权归原作者所有，如有侵权请联系删除。

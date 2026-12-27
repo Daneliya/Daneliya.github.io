@@ -375,3 +375,6 @@ https://blog.csdn.net/pushiqiang/article/details/78682323
 [Ubuntu Docker 安装 | 菜鸟教程 (runoob.com)](https://www.runoob.com/docker/ubuntu-docker-install.html)
 
 修改运行中的docker容器的端口映射：https://blog.csdn.net/lcc2001/article/details/133888294
+
+> 引用来源：[cr.console.aliyun.com](https://cr.console.aliyun.com/cn-hangzhou/instances/mirrors)\
+> 本站为个人知识库，仅供学习使用，不作商业用途；版权归原作者所有，如有侵权请联系删除。

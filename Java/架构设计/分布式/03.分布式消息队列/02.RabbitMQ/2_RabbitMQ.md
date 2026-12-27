@@ -729,8 +729,6 @@ public void testSendDirectExchange() {
 
 `item.*`：只能匹配`item.spu`
 
-​
-
 图示：
 
 ![image-20210717170705380](/assets/image-20210717170705380.CDVw5Mou.png)

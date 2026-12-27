@@ -432,3 +432,9 @@ url: /Java/架构设计/分布式/07.分布式日志收集/SpringBoot集成ELK.m
 > 4. 索引配置,进行页面展示的数据
 >
 > 5. 查看日志
+
+https://blog.csdn.net/syc000666/article/details/98668485
+
+https://juejin.cn/post/7603783314713002020
+
+日志定期失效：https://blog.csdn.net/qq\_41631365/article/details/109773675

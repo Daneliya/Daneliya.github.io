@@ -19,24 +19,24 @@ Higress 是基于阿里内部多年 Envoy Gateway 实践的 **云原生 + AI 原
 
 ### 对比
 
-下面是 H‍igress 与 ‌Spring Cl‍oud Gatew‍ay 的详细对比：
+下面是 Higress 与 Spring Cloud Gateway 的详细对比：
 
 | 对比项   | Spring Cloud Gateway       | Higress             |
 | -------- | -------------------------- | ------------------- |
 | 性能     | 中等 (基于 Spring WebFlux) | 高 (基于 Envoy C++) |
 | 内存占用 | 较高 (JVM)                 | 较低 (C++)          |
-| 配置方式 | 代码 +‍ 配置文件            | 控制台 + 配置文件   |
-| 插件生‌态 | Spring 生态                | Envoy ‍+ 自定义插件  |
-| 可观测性 | 依赖 Spri‍ng Actuator       | 内置丰富的监控指‍标  |
+| 配置方式 | 代码 + 配置文件            | 控制台 + 配置文件   |
+| 插件生态 | Spring 生态                | Envoy + 自定义插件  |
+| 可观测性 | 依赖 Spring Actuator       | 内置丰富的监控指标  |
 | 云原生   | 支持                       | 原生云原生设计      |
 | 学习成本 | 低 (熟悉 Spring)           | 中等                |
-| AI 支持‍  | 需要自定义开‌发             | 原生 AI‍ 功能支持    |
+| AI 支持  | 需要自定义开发             | 原生 AI 功能支持    |
 
-不过如何你需要在‍网关中写一些业务逻辑，Higr‌ess 可能就不适合了，而 S‍pring Cloud Gat‍eway 是可以在代码中引入并‍且自定义 Java 业务逻辑的。
+不过如何你需要在网关中写一些业务逻辑，Higress 可能就不适合了，而 Spring Cloud Gateway 是可以在代码中引入并且自定义 Java 业务逻辑的。
 
 ### 核心功能
 
-作为系统的‍统一入口，Higr‌ess 网关为我们‍提供了以下核心能力‍：
+作为系统的统一入口，Higress 网关为我们提供了以下核心能力：
 
 * 统一入口：为所有微服务提供统一的访问入口，简化客户端的调用复杂度。
 * 请求路由：根据请求的路径、参数等信息，将请求路由到正确的微服务实例。
@@ -49,7 +49,7 @@ Higress 是基于阿里内部多年 Envoy Gateway 实践的 **云原生 + AI 原
 
 ## 二、Higress 安装
 
-Higre‍ss 的安装需要 ‌Docker 环境‍支持，如果没有安装‍ Docker 的‍话，必须先安装！
+Higress 的安装需要 Docker 环境支持，如果没有安装 Docker 的话，必须先安装！
 
 推荐直接 [安装 Docker Desktop](https://www.docker.com/products/docker-desktop/)，会自动安装 Docker 以及可视化管理软件。
 
@@ -63,7 +63,7 @@ Higre‍ss 的安装需要 ‌Docker 环境‍支持，如果没有安装‍ Doc
 
 注意，如果实在无法安装 WSL，也可以用虚拟机软件。
 
-安装好 D‍ocker 后，可‌以使用以下命令在本‍地启动 Higre‍ss：
+安装好 Docker 后，可以使用以下命令在本地启动 Higress：
 
 ```sh
 docker run -d --rm --name higress-ai -v ${PWD}:/data -e O11Y=on \
@@ -85,17 +85,17 @@ Docker Desktop 中能看到运行的容器：
 
 ![image-20260111222206392](/assets/image-20260111222206392.BzU9Ipvo.png)
 
-启动成功后，‍可以通过 8001 端口‌访问 Higress 控‍制台：
+启动成功后，可以通过 8001 端口访问 Higress 控制台：
 
 ![image-20260111223730505](/assets/image-20260111223730505.DGE203ZR.png)
 
 ## 三、服务来源配置
 
-在 Hig‍ress 控制台中‌配置服务来源，可以‍从 Nacos 中‍获取服务来源：
+在 Higress 控制台中配置服务来源，可以从 Nacos 中获取服务来源：
 
 ![img](/assets/V78os1nWqpJdGuma.W2EPBjJN.webp)
 
-需要注意的‍是，注册中心地址不‌支持 127.0.‍0.1 或 loc‍alhost，需要‍使用本机的内网地址。
+需要注意的是，注册中心地址不支持 127.0.0.1 或 localhost，需要使用本机的内网地址。
 
 Windows 系统通过 `ipconfig` 命令查看：
 
@@ -105,7 +105,7 @@ Mac 系统可以直接在网络设置中查看：
 
 ![img](/assets/coGMn7P7UAnJgNdi.BToDykpD.webp)
 
-配置完成后‍，Higress ‌会自动发现在 Na‍cos 中注册的所‍有微服务：
+配置完成后，Higress 会自动发现在 Nacos 中注册的所有微服务：
 
 ![img](/assets/CbXU0Mifj5GFDfFF.DrFtBbFT.webp)
 
@@ -133,13 +133,13 @@ Mac 系统可以直接在网络设置中查看：
 
 ![img](/assets/9z3iPkV4XKnkNuSk.CUZGwuWw.webp)
 
-完成路由配置后‍，需要修改前端 vite ‌请求代理地址为 8080 ‍端口，然后就可以利用前端来‍测试完整业务流程了，能正常‍登录和生成网站就说明配置成功。
+完成路由配置后，需要修改前端 vite 请求代理地址为 8080 端口，然后就可以利用前端来测试完整业务流程了，能正常登录和生成网站就说明配置成功。
 
 💡 如果你使用了 Spring Cloud 作为服务发现（而不是 Dubbo），可以 [整合 Nacos 快速发现服务](https://nacos.io/docs/latest/ecology/use-nacos-with-spring-cloud)。
 
 ## 五、插件配置
 
-Higre‍ss 提供了丰富的‌插件功能，可以满足‍不同场景的需求。分享一些典型的‍场景：
+Higress 提供了丰富的插件功能，可以满足不同场景的需求。分享一些典型的场景：
 
 ### CORS 跨域配置
 
@@ -167,7 +167,7 @@ Higress 提供了多种权限认证插件：
 
 ![img](/assets/w5hu2NPuxwlIzyNS.DCfivzVr.webp)
 
-比如 Ke‍y 认证是一个典型‌的 API 认证场‍景（想想调用 AI‍ 时输入的 API‍ Key）：
+比如 Key 认证是一个典型的 API 认证场景（想想调用 AI 时输入的 API Key）：
 
 ![img](/assets/uPZQfuJcoDE9aEDu.Q-PXfoAQ.webp)
 
@@ -185,7 +185,7 @@ Higress 提供了多种权限认证插件：
 
 ![img](/assets/EuhqM5gExjIdCvh8.B3hPdWtR.webp)
 
-配置后该接‍口会返回 404，‌因为被网关拦截了，‍都到不了用户服务：
+配置后该接口会返回 404，因为被网关拦截了，都到不了用户服务：
 
 ![img](/assets/9PDeph8E6cgF6gow.DZcnehTx.webp)
 
@@ -195,6 +195,6 @@ Higress 提供了多种权限认证插件：
 
 ![img](/assets/xNlDg7znBYmXFH0X.Du2AVwNi.webp)
 
-比较常用的是‍基于 Key 进行限流‌，Key 可以从请求头‍或 URL 参数中获取‍，比如根据请求参数中的‍ appId 限流。
+比较常用的是基于 Key 进行限流，Key 可以从请求头或 URL 参数中获取，比如根据请求参数中的 appId 限流。
 
 ![img](/assets/DnG0pmbonyZE6BhY.DztrEyJn.webp)

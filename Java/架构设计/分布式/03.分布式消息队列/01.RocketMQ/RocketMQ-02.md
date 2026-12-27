@@ -223,14 +223,18 @@ clientPort=2181
 dataDir=/usr/local/zookeeper-cluster/zookeeper-1/data
 ```
 
-​	修改/usr/local/zookeeper-cluster/zookeeper-2/conf/zoo.cfg
+```
+修改/usr/local/zookeeper-cluster/zookeeper-2/conf/zoo.cfg
+```
 
 ```shell
 clientPort=2182
 dataDir=/usr/local/zookeeper-cluster/zookeeper-2/data
 ```
 
-​	修改/usr/local/zookeeper-cluster/zookeeper-3/conf/zoo.cfg
+```
+修改/usr/local/zookeeper-cluster/zookeeper-3/conf/zoo.cfg
+```
 
 ```shell
 clientPort=2183
